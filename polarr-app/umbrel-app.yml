@@ -2,7 +2,7 @@ manifestVersion: 1
 id: polarr-app
 category: media
 name: Polarr
-version: "0.6.50"
+version: "0.6.51"
 tagline: Discover, request, and stream your homeserver music
 icon: https://raw.githubusercontent.com/KevinGuest/polarr-app/main/polarr-app/icon.png
 port: 3647
@@ -35,10 +35,10 @@ description: >-
   Polarr does not ship Lidarr itself; install Lidarr from the Umbrel App Store
   first if you want automated *arr-style acquisition.
 releaseNotes: |-
-  - **Much faster on large libraries** — album pages, search, play and the library no longer scan every track on each request
-  - **Clean album links** — /album/artist/title instead of a long token; old links still work
-  - **Search** — titles with apostrophes are found through the fast index
-  - **Desktop** — v0.2.30 bundles the latest UI (macOS + Windows)
+  - **AAC copies now saved** — pre-encoded FLAC/WAV tracks were never stored on Docker installs, so every play sent the full file and iPhone re-encoded each time
+  - **Disk cleanup** — abandoned encodes are removed from the container temp folder on start
+  - **Lighter background work** — pre-encoding runs at low priority
+  - **Admin** — ffmpeg no longer shows as Missing when it is installed
 developer: Kevin Guest
 website: https://github.com/KevinGuest/polarr-app
 submitter: KevinGuest
