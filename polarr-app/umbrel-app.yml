@@ -2,7 +2,7 @@ manifestVersion: 1
 id: polarr-app
 category: media
 name: Polarr
-version: "0.6.52"
+version: "0.6.53"
 tagline: Discover, request, and stream your homeserver music
 icon: https://raw.githubusercontent.com/KevinGuest/polarr-app/main/polarr-app/icon.png
 port: 3647
@@ -35,10 +35,9 @@ description: >-
   Polarr does not ship Lidarr itself; install Lidarr from the Umbrel App Store
   first if you want automated *arr-style acquisition.
 releaseNotes: |-
-  - **Server stays responsive** — at most two on-demand encodes run at once, newest request first; phones pre-fetching tracks can no longer swamp the box
-  - **Lighter iOS and desktop apps** — replies are processed in one pass and offline artwork downloads are queued instead of fired all at once
-  - **Security** — dependency fixes (cross-spawn, minimatch, glob, cookie) and stricter user-id decryption
-  - **Desktop** — v0.2.31 bundles the latest UI (macOS + Windows)
+  - **Faster YouTube tracks** — the two lookups for a track now run together instead of one after the other
+  - **Quicker yt-dlp** — the image ships the pre-unpacked build, which skips a self-extract on every launch
+  - **yt-dlp 2026.12.06** — newer extractor, checksum-verified at build
 developer: Kevin Guest
 website: https://github.com/KevinGuest/polarr-app
 submitter: KevinGuest
